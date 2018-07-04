@@ -1,7 +1,7 @@
 // Brompton seatpost height insert
 
 height = 45; // Desired reduction in seatpost height from maximum extent
-slack = 0.1; // Increase this to let the seatpost slide more freely
+slack = 0.2; // Increase this to let the seatpost slide more freely
 
 inner_diameter = 31.8 + slack;
 outer_diameter = 35.0 - slack;
